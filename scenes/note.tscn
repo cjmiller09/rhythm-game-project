@@ -9,6 +9,11 @@ size = Vector2(62, 61)
 [node name="note" type="Node2D"]
 script = ExtResource("1_wi4gy")
 
+[node name="Line2D" type="Line2D" parent="."]
+points = PackedVector2Array(0, 0)
+width = 30.0
+default_color = Color(1, 0.196078, 1, 1)
+
 [node name="Sprite2D" type="Sprite2D" parent="."]
 scale = Vector2(0.206667, 0.206667)
 texture = ExtResource("1_v0s6m")
