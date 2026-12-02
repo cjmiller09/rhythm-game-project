@@ -5,14 +5,9 @@ var hold: float = 0
 @onready var line: Line2D = $Line2D
 @onready var sprite_2d: Sprite2D = $Sprite2D
 @onready var hitbox: Area2D = $Hitbox
-@onready var cursor_hitbox: Area2D = %CursorHitbox
+@onready var cursor_hitbox: Area2D = get_tree().get_first_node_in_group("cursor_hitbox")
 
-
-# Called when the node enters the scene tree for the first time.
-func _ready() -> void:
-	pass # Replace with function body.
-
-func setupNote(xPos: float, newHold: float) -> void:
+func setup(xPos: float, newHold: float) -> void:
 	position.x = xPos
 	position.y = 0
 	if newHold > 0:

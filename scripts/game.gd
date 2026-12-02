@@ -5,8 +5,7 @@ var note_tscn = preload("res://scenes/note.tscn")
 func _ready() -> void:
 	var note = note_tscn.instantiate()
 	$NoteContainer.add_child(note)
-	note.setupNote(594.0, 500.0)
-
+	note.setup(randf_range(10,800),0)
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _process(delta: float) -> void:

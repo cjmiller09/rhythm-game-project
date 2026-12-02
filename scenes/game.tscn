@@ -11,3 +11,5 @@ unique_name_in_owner = true
 position = Vector2(594, 561)
 
 [node name="NoteContainer" type="Node2D" parent="."]
+
+[node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="."]

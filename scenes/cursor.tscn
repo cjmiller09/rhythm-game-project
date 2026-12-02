@@ -19,7 +19,7 @@ texture = ExtResource("2_g3amp")
 points = PackedVector2Array(-2022, 0, 2025, 0)
 default_color = Color(0.733005, 0.733005, 0.733005, 1)
 
-[node name="CursorHitbox" type="Area2D" parent="."]
+[node name="CursorHitbox" type="Area2D" parent="." groups=["cursor_hitbox"]]
 unique_name_in_owner = true
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="CursorHitbox"]
