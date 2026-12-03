@@ -1,7 +1,7 @@
 [gd_scene load_steps=4 format=3 uid="uid://bcghwjadekwpq"]
 
 [ext_resource type="Script" path="res://scripts/cursor.gd" id="1_left1"]
-[ext_resource type="Texture2D" uid="uid://dumqgmolyj0eh" path="res://assets/2026_11_20_0g9_Kleki.png" id="2_g3amp"]
+[ext_resource type="Texture2D" uid="uid://dfi3a3u6ykxb0" path="res://assets/cursor.png" id="2_nd3l8"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_tcnex"]
 size = Vector2(100, 98)
@@ -13,7 +13,7 @@ script = ExtResource("1_left1")
 z_index = 1
 position = Vector2(-7.62939e-06, 0)
 scale = Vector2(0.336667, 0.336667)
-texture = ExtResource("2_g3amp")
+texture = ExtResource("2_nd3l8")
 
 [node name="Line2D" type="Line2D" parent="."]
 points = PackedVector2Array(-2022, 0, 2025, 0)
