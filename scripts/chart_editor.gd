@@ -31,7 +31,21 @@ func _process(delta: float) -> void:
 		if is_holding and Input.is_action_just_released("hit"):
 			is_holding = false
 			end_x = cursor.position.x
-			print("start: ",start_x," end: ",end_x, " hold: ",hold_time)
+			var note_data: Array = [start_x, end_x, hold_time, get_song_time()]
+			notes.append(note_data)
+
+func _input(event: InputEvent) -> void:
+	if event is InputEventKey and event.is_action_pressed("ui_home"):
+		music.stop()
+		playing = false
+		export(notes, "res://charts/test.json")
+		print("Exported chart to \"res://charts/test.json\"")
+		
+
+func export(data: Array, path: String) -> void:
+	var json_string = JSON.stringify(data, "\t")
+	var file = FileAccess.open(path, FileAccess.WRITE)
+	file.store_string(json_string)
 
 func get_song_time() -> float:
 	if not music.playing:
