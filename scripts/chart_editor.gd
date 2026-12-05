@@ -1,6 +1,6 @@
 extends Node2D
 
-const MIN_HOLD = 0.2
+const MIN_HOLD = 0.3
 const SAVE_PATH = "res://charts/test.json"
 
 @onready var music: AudioStreamPlayer2D = $AudioStreamPlayer2D
@@ -12,18 +12,18 @@ var is_holding: bool = false
 var hold_time: float = 0
 var start_x: float = 0
 var end_x: float = 0
+var time: float = 0
 
-# play & sync song and record cursor x positions, time in songs, and hold duration
-# add to array and save formatted to json with song/chart data
-# import in main and load data to spawn notes
+# TODO: add customizable speeds and update game.gd and note.gd
 
 func _process(delta: float) -> void:
 	if Input.is_action_just_pressed("ui_accept"):
 		music.play()
 		playing = true
-	if playing: #check if holding more than MIN_HOLD
+	if playing:
 		if Input.is_action_just_pressed("hit"):
 			start_x = cursor.position.x
+			time = get_song_time()
 			hold_time = 0
 			is_holding = true
 		if is_holding and Input.is_action_pressed("hit"):
@@ -31,18 +31,27 @@ func _process(delta: float) -> void:
 		if is_holding and Input.is_action_just_released("hit"):
 			is_holding = false
 			end_x = cursor.position.x
-			var note_data: Array = [start_x, end_x, hold_time, get_song_time()]
+			var note_data = {
+				"time": time,
+				"start_x": start_x,
+				"end_x": end_x,
+				"duration": hold_time if hold_time >= MIN_HOLD else 0.0
+			}
 			notes.append(note_data)
 
 func _input(event: InputEvent) -> void:
 	if event is InputEventKey and event.is_action_pressed("ui_home"):
 		music.stop()
 		playing = false
-		export(notes, "res://charts/test.json")
+		var data = {
+			"song_path": music.stream.resource_path,
+			"notes": notes
+		}
+		export(data, "res://charts/test.json")
 		print("Exported chart to \"res://charts/test.json\"")
 		
 
-func export(data: Array, path: String) -> void:
+func export(data: Dictionary, path: String) -> void:
 	var json_string = JSON.stringify(data, "\t")
 	var file = FileAccess.open(path, FileAccess.WRITE)
 	file.store_string(json_string)

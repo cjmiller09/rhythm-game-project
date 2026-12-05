@@ -1,0 +1,659 @@
+{
+	"notes": [
+		{
+			"duration": 0,
+			"end_x": 317,
+			"start_x": 167,
+			"time": 5.63997941013563
+		},
+		{
+			"duration": 0,
+			"end_x": 682,
+			"start_x": 556,
+			"time": 6.08462570121229
+		},
+		{
+			"duration": 0,
+			"end_x": 1017,
+			"start_x": 1048,
+			"time": 6.56131257770765
+		},
+		{
+			"duration": 0,
+			"end_x": 545,
+			"start_x": 563,
+			"time": 7.03914945438612
+		},
+		{
+			"duration": 0,
+			"end_x": 204,
+			"start_x": 121,
+			"time": 7.48485826862562
+		},
+		{
+			"duration": 0,
+			"end_x": 343,
+			"start_x": 377,
+			"time": 7.74128150754774
+		},
+		{
+			"duration": 0,
+			"end_x": 143,
+			"start_x": 143,
+			"time": 7.94870662195814
+		},
+		{
+			"duration": 0,
+			"end_x": 338,
+			"start_x": 338,
+			"time": 8.34850029612196
+		},
+		{
+			"duration": 0,
+			"end_x": 598,
+			"start_x": 596,
+			"time": 8.87637278953016
+		},
+		{
+			"duration": 0,
+			"end_x": 900,
+			"start_x": 1023,
+			"time": 9.34323714286268
+		},
+		{
+			"duration": 0,
+			"end_x": 826,
+			"start_x": 742,
+			"time": 9.56468081156385
+		},
+		{
+			"duration": 0,
+			"end_x": 995,
+			"start_x": 993,
+			"time": 9.79782351139295
+		},
+		{
+			"duration": 0,
+			"end_x": 876,
+			"start_x": 875,
+			"time": 10.2532808335975
+		},
+		{
+			"duration": 0,
+			"end_x": 616,
+			"start_x": 623,
+			"time": 10.7238351869301
+		},
+		{
+			"duration": 0.5831,
+			"end_x": 153,
+			"start_x": 154,
+			"time": 11.1984715556434
+		},
+		{
+			"duration": 0,
+			"end_x": 362,
+			"start_x": 365,
+			"time": 12.0088709199013
+		},
+		{
+			"duration": 0,
+			"end_x": 237,
+			"start_x": 196,
+			"time": 12.5788355997108
+		},
+		{
+			"duration": 0.671884999999996,
+			"end_x": 967,
+			"start_x": 977,
+			"time": 13.0252798442787
+		},
+		{
+			"duration": 0,
+			"end_x": 726,
+			"start_x": 715,
+			"time": 13.9089524262489
+		},
+		{
+			"duration": 0,
+			"end_x": 982,
+			"start_x": 1011,
+			"time": 14.3814618260902
+		},
+		{
+			"duration": 0,
+			"end_x": 601,
+			"start_x": 578,
+			"time": 14.8673562259315
+		},
+		{
+			"duration": 0,
+			"end_x": 1026,
+			"start_x": 1026,
+			"time": 15.3073704704994
+		},
+		{
+			"duration": 0,
+			"end_x": 1023,
+			"start_x": 1026,
+			"time": 15.4560699214882
+		},
+		{
+			"duration": 0,
+			"end_x": 744,
+			"start_x": 744,
+			"time": 15.735317730265
+		},
+		{
+			"duration": 0,
+			"end_x": 954,
+			"start_x": 1087,
+			"time": 16.2393092234901
+		},
+		{
+			"duration": 0,
+			"end_x": 182,
+			"start_x": 175,
+			"time": 16.7064615458778
+		},
+		{
+			"duration": 0,
+			"end_x": 529,
+			"start_x": 529,
+			"time": 17.1614528678993
+		},
+		{
+			"duration": 0,
+			"end_x": 510,
+			"start_x": 529,
+			"time": 17.2871263029579
+		},
+		{
+			"duration": 0,
+			"end_x": 295,
+			"start_x": 318,
+			"time": 17.5347249566444
+		},
+		{
+			"duration": 0,
+			"end_x": 757,
+			"start_x": 757,
+			"time": 17.8239068428749
+		},
+		{
+			"duration": 0,
+			"end_x": 275,
+			"start_x": 354,
+			"time": 18.0573094500526
+		},
+		{
+			"duration": 0,
+			"end_x": 540,
+			"start_x": 397,
+			"time": 18.3010441810097
+		},
+		{
+			"duration": 0,
+			"end_x": 962,
+			"start_x": 922,
+			"time": 18.5352048808388
+		},
+		{
+			"duration": 0,
+			"end_x": 652,
+			"start_x": 681,
+			"time": 18.7733415960487
+		},
+		{
+			"duration": 0,
+			"end_x": 241,
+			"start_x": 252,
+			"time": 19.0128362343544
+		},
+		{
+			"duration": 0,
+			"end_x": 554,
+			"start_x": 411,
+			"time": 19.2530019341835
+		},
+		{
+			"duration": 0,
+			"end_x": 711,
+			"start_x": 634,
+			"time": 19.3792183692421
+		},
+		{
+			"duration": 0,
+			"end_x": 866,
+			"start_x": 894,
+			"time": 19.6816511939491
+		},
+		{
+			"duration": 0,
+			"end_x": 420,
+			"start_x": 386,
+			"time": 19.9464840025429
+		},
+		{
+			"duration": 0,
+			"end_x": 828,
+			"start_x": 674,
+			"time": 20.1463405936073
+		},
+		{
+			"duration": 0,
+			"end_x": 740,
+			"start_x": 932,
+			"time": 20.4235753560585
+		},
+		{
+			"duration": 0,
+			"end_x": 518,
+			"start_x": 475,
+			"time": 20.6288769471229
+		},
+		{
+			"duration": 0,
+			"end_x": 840,
+			"start_x": 863,
+			"time": 20.863612646952
+		},
+		{
+			"duration": 0,
+			"end_x": 550,
+			"start_x": 513,
+			"time": 21.1020203932899
+		},
+		{
+			"duration": 0,
+			"end_x": 856,
+			"start_x": 936,
+			"time": 21.3319659693397
+		},
+		{
+			"duration": 0,
+			"end_x": 515,
+			"start_x": 321,
+			"time": 21.5818307002968
+		},
+		{
+			"duration": 0,
+			"end_x": 965,
+			"start_x": 939,
+			"time": 21.8112124001259
+		},
+		{
+			"duration": 0,
+			"end_x": 898,
+			"start_x": 986,
+			"time": 22.0201540376991
+		},
+		{
+			"duration": 0,
+			"end_x": 279,
+			"start_x": 385,
+			"time": 22.2646487686561
+		},
+		{
+			"duration": 0,
+			"end_x": 152,
+			"start_x": 141,
+			"time": 22.672033950785
+		},
+		{
+			"duration": 0,
+			"end_x": 809,
+			"start_x": 809,
+			"time": 22.9996128996376
+		},
+		{
+			"duration": 0,
+			"end_x": 338,
+			"start_x": 457,
+			"time": 23.3826079730018
+		},
+		{
+			"duration": 0,
+			"end_x": 215,
+			"start_x": 50,
+			"time": 23.6260517039589
+		},
+		{
+			"duration": 0,
+			"end_x": 866,
+			"start_x": 813,
+			"time": 23.8404892488807
+		},
+		{
+			"duration": 0,
+			"end_x": 349,
+			"start_x": 244,
+			"time": 24.1052340574745
+		},
+		{
+			"duration": 0,
+			"end_x": 987,
+			"start_x": 923,
+			"time": 24.3237897261757
+		},
+		{
+			"duration": 0,
+			"end_x": 988,
+			"start_x": 988,
+			"time": 24.5595634260048
+		},
+		{
+			"duration": 0,
+			"end_x": 960,
+			"start_x": 988,
+			"time": 24.6728736907753
+		},
+		{
+			"duration": 0,
+			"end_x": 484,
+			"start_x": 525,
+			"time": 24.8955773594764
+		},
+		{
+			"duration": 0,
+			"end_x": 258,
+			"start_x": 222,
+			"time": 25.2199752929481
+		},
+		{
+			"duration": 0,
+			"end_x": 852,
+			"start_x": 798,
+			"time": 25.4312889305214
+		},
+		{
+			"duration": 0,
+			"end_x": 322,
+			"start_x": 362,
+			"time": 25.6780706614784
+		},
+		{
+			"duration": 0.218937000000001,
+			"end_x": 255,
+			"start_x": 245,
+			"time": 25.9080673301796
+		},
+		{
+			"duration": 0,
+			"end_x": 983,
+			"start_x": 961,
+			"time": 26.3737016371864
+		},
+		{
+			"duration": 0,
+			"end_x": 772,
+			"start_x": 766,
+			"time": 26.7152106171669
+		},
+		{
+			"duration": 0,
+			"end_x": 191,
+			"start_x": 308,
+			"time": 27.0647697055458
+		},
+		{
+			"duration": 0,
+			"end_x": 158,
+			"start_x": 154,
+			"time": 27.2085210944618
+		},
+		{
+			"duration": 0,
+			"end_x": 239,
+			"start_x": 168,
+			"time": 27.331522436869
+		},
+		{
+			"duration": 0,
+			"end_x": 845,
+			"start_x": 815,
+			"time": 27.5560420901893
+		},
+		{
+			"duration": 0,
+			"end_x": 1010,
+			"start_x": 976,
+			"time": 27.7580196966347
+		},
+		{
+			"duration": 0,
+			"end_x": 684,
+			"start_x": 806,
+			"time": 28.0312365052284
+		},
+		{
+			"duration": 0,
+			"end_x": 324,
+			"start_x": 399,
+			"time": 28.2414861274208
+		},
+		{
+			"duration": 0,
+			"end_x": 290,
+			"start_x": 322,
+			"time": 28.3556704387001
+		},
+		{
+			"duration": 0,
+			"end_x": 203,
+			"start_x": 156,
+			"time": 28.6056561696571
+		},
+		{
+			"duration": 0,
+			"end_x": 794,
+			"start_x": 767,
+			"time": 28.8447278233436
+		},
+		{
+			"duration": 0,
+			"end_x": 977,
+			"start_x": 946,
+			"time": 28.9513811807655
+		},
+		{
+			"duration": 0,
+			"end_x": 326,
+			"start_x": 464,
+			"time": 29.1911988805946
+		},
+		{
+			"duration": 0,
+			"end_x": 618,
+			"start_x": 460,
+			"time": 29.3960664716591
+		},
+		{
+			"duration": 0,
+			"end_x": 817,
+			"start_x": 730,
+			"time": 29.5926290627235
+		},
+		{
+			"duration": 0,
+			"end_x": 699,
+			"start_x": 865,
+			"time": 29.84393471641
+		},
+		{
+			"duration": 0,
+			"end_x": 745,
+			"start_x": 445,
+			"time": 30.0737574162391
+		},
+		{
+			"duration": 0,
+			"end_x": 633,
+			"start_x": 781,
+			"time": 30.1923387275184
+		},
+		{
+			"duration": 0,
+			"end_x": 212,
+			"start_x": 224,
+			"time": 30.4722545672401
+		},
+		{
+			"duration": 0,
+			"end_x": 893,
+			"start_x": 885,
+			"time": 30.7621183608192
+		},
+		{
+			"duration": 0,
+			"end_x": 352,
+			"start_x": 417,
+			"time": 30.9963870606483
+		},
+		{
+			"duration": 0,
+			"end_x": 372,
+			"start_x": 310,
+			"time": 31.2172457293495
+		},
+		{
+			"duration": 0.305974000000002,
+			"end_x": 888,
+			"start_x": 888,
+			"time": 31.4743965068153
+		},
+		{
+			"duration": 0,
+			"end_x": 552,
+			"start_x": 607,
+			"time": 31.9425698138222
+		},
+		{
+			"duration": 0,
+			"end_x": 276,
+			"start_x": 452,
+			"time": 32.060624202372
+		},
+		{
+			"duration": 0,
+			"end_x": 713,
+			"start_x": 362,
+			"time": 32.2707087472938
+		},
+		{
+			"duration": 0,
+			"end_x": 993,
+			"start_x": 1007,
+			"time": 32.5829056957802
+		},
+		{
+			"duration": 0,
+			"end_x": 344,
+			"start_x": 381,
+			"time": 32.8571734582313
+		},
+		{
+			"duration": 0,
+			"end_x": 832,
+			"start_x": 758,
+			"time": 33.0784831730751
+		},
+		{
+			"duration": 0,
+			"end_x": 385,
+			"start_x": 653,
+			"time": 33.3321158578895
+		},
+		{
+			"duration": 0,
+			"end_x": 359,
+			"start_x": 121,
+			"time": 33.5492965265907
+		},
+		{
+			"duration": 0,
+			"end_x": 879,
+			"start_x": 883,
+			"time": 33.7889281337684
+		},
+		{
+			"duration": 0,
+			"end_x": 861,
+			"start_x": 879,
+			"time": 33.8972494911903
+		},
+		{
+			"duration": 0,
+			"end_x": 486,
+			"start_x": 486,
+			"time": 34.1581201760048
+		},
+		{
+			"duration": 0,
+			"end_x": 172,
+			"start_x": 180,
+			"time": 34.456379139872
+		},
+		{
+			"duration": 0,
+			"end_x": 872,
+			"start_x": 888,
+			"time": 34.6990639323524
+		},
+		{
+			"duration": 0,
+			"end_x": 282,
+			"start_x": 321,
+			"time": 34.9352975395302
+		},
+		{
+			"duration": 0,
+			"end_x": 856,
+			"start_x": 611,
+			"time": 35.1636771467079
+		},
+		{
+			"duration": 0,
+			"end_x": 249,
+			"start_x": 711,
+			"time": 35.3780038769325
+		},
+		{
+			"duration": 0,
+			"end_x": 843,
+			"start_x": 365,
+			"time": 35.6338055463661
+		},
+		{
+			"duration": 0,
+			"end_x": 424,
+			"start_x": 668,
+			"time": 35.875120292704
+		},
+		{
+			"duration": 0,
+			"end_x": 440,
+			"start_x": 210,
+			"time": 36.1031919614052
+		},
+		{
+			"duration": 0,
+			"end_x": 813,
+			"start_x": 944,
+			"time": 36.3132894909462
+		},
+		{
+			"duration": 0,
+			"end_x": 421,
+			"start_x": 237,
+			"time": 36.5745073610634
+		},
+		{
+			"duration": 0,
+			"end_x": 912,
+			"start_x": 929,
+			"time": 36.7896978906044
+		}
+	],
+	"song_path": "res://assets/prodBigMike!, GlitchCat - whatdoyousee.mp3"
+}

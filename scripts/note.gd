@@ -1,9 +1,10 @@
 extends Node2D
 
-var speed: float = 300.0
+var speed: float = 500.0
 var hold: float = 0
 var is_holding: bool = false
 var remaining: float = 0.0
+var end_offset: float = 0.0
 
 @onready var line: Line2D = $Line2D
 @onready var sprite_2d: Sprite2D = $Sprite2D
@@ -13,15 +14,16 @@ var remaining: float = 0.0
 signal hit(is_hold: bool)
 signal missed
 
-func setup(xPos: float, newHold: float) -> void:
+func setup(xPos: float, newHold: float, endX: float = 0.0) -> void:
 	position.x = xPos
 	position.y = 0
+	end_offset = endX
 	if newHold > 0:
 		hold = newHold
 		remaining = newHold
 		line.clear_points()
 		line.add_point(Vector2(0,0))
-		line.add_point(Vector2(0,-hold))
+		line.add_point(Vector2(endX,-hold))
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _process(delta: float) -> void:
@@ -31,7 +33,7 @@ func _process(delta: float) -> void:
 			hit.emit(true)
 			queue_free()
 			return
-		line.set_point_position(1, Vector2(0, -remaining))
+		line.set_point_position(1, Vector2(end_offset, -remaining))
 		if not Input.is_action_pressed("hit") or not hitbox.overlaps_area(cursor_hitbox):
 			missed.emit()
 			queue_free()
